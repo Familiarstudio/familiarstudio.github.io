@@ -48,7 +48,6 @@ const EN = {
   'tt.edits.d': 'Edits in English',
   'tt.soon.t': 'Down We Go',
   'tt.soon.d': 'Dives on TikTok',
-  'tt.soon.b': 'soon',
   'tg.title': 'Studio news and new videos',
   'tg.text': 'A new video is out or a new format starts — we post it in the channel.',
   'tg.btn': 'Open the channel',
