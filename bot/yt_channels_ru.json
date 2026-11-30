@@ -1,0 +1,127 @@
+[
+ {
+  "key": "choice_ru",
+  "id": "UCXddpRlOW8LAi2ZXRNxyZxA",
+  "name": "Что выберешь?"
+ },
+ {
+  "key": "oneday_ru",
+  "id": "UCzgIvgmOAsvzgCI5jfOh2uQ",
+  "name": "Один день тогда"
+ },
+ {
+  "key": "body_ru",
+  "id": "UCASGYrpayPXBpw1kx36YIiA",
+  "name": "Тело изнутри"
+ },
+ {
+  "key": "table_ru",
+  "id": "UCmYF7W1VKeo22d0Uk4oix-A",
+  "name": "Карта на столе"
+ },
+ {
+  "key": "lofi-horror_ru",
+  "id": "UCSz4ZpczjerIyzC4F_C7edg",
+  "name": "Ночная запись"
+ },
+ {
+  "key": "epic_ru",
+  "id": "UCdTmIWQbkXhATMvdiiodBqw",
+  "name": "Битва-ловушка"
+ },
+ {
+  "key": "warmap_ru",
+  "id": "UCZWJk0EdI9LfYElUWTi7Z-Q",
+  "name": "Поход на карте"
+ },
+ {
+  "key": "ages_ru",
+  "id": "UC0P2XBx89mMtoh03MtNBldw",
+  "name": "То же место"
+ },
+ {
+  "key": "descent_ru",
+  "id": "UCTPY_iyiJlrOua6_uQQN_pg",
+  "name": "Спускаемся"
+ },
+ {
+  "key": "inside_ru",
+  "id": "UCU--fQgtT33qnthwmbl-ZkQ",
+  "name": "Внутри машины"
+ },
+ {
+  "key": "lineup_ru",
+  "id": "UCtODzm9oElcfaH3D0jo20Lg",
+  "name": "Размеры в ряд"
+ },
+ {
+  "key": "roundhead_ru",
+  "id": "UCRzHXK2O-PGMIYc1QKc0Znw",
+  "name": "Нет, не так"
+ },
+ {
+  "key": "youstory_ru",
+  "id": "UCFMEPveLgadnjFQLwaLQXQA",
+  "name": "Ты в истории"
+ },
+ {
+  "key": "diorama_ru",
+  "id": "UCaiBwX_vyJGO4svE0WNjHfA",
+  "name": "Мир на плитке"
+ },
+ {
+  "key": "map_ru",
+  "id": "UCQeAvIrZOMhu6N9DBpqRuWA",
+  "name": "Странные границы"
+ },
+ {
+  "key": "scale_ru",
+  "id": "UCsLO5lbHV35TEdtHdZ6bGrA",
+  "name": "В масштабе"
+ },
+ {
+  "key": "tour_ru",
+  "id": "UCK43k8c2-BI4I69IlQv3OXA",
+  "name": "История пешком"
+ },
+ {
+  "key": "pixel_ru",
+  "id": "UCd5N9kU6fv1roH6mHC5NDzQ",
+  "name": "История в пикселях"
+ },
+ {
+  "key": "tapestry_ru",
+  "id": "UCFb9iqh94DwmGK1Q67gcHKg",
+  "name": "Вышитая история"
+ },
+ {
+  "key": "topmap_ru",
+  "id": "UCQteccoEebxhCaX76SNMvnQ",
+  "name": "Битва сверху"
+ },
+ {
+  "key": "section_ru",
+  "id": "UCdH1H3eXFGqZWR4YKGt8hvw",
+  "name": "В разрезе"
+ },
+ {
+  "key": "dummy_ru",
+  "id": "UC7O3EEyKDWxjGx54DtbuvOQ",
+  "name": "Манекен проверит"
+ },
+ {
+  "key": "whosephoto_ru",
+  "id": "UCUR1u-VwPK6ibhKtaDhfzeg",
+  "name": "Чьё это фото?"
+ },
+ {
+  "key": "museum_ru",
+  "id": "UCXpqB6Fu5yeb05GZQwknnYg",
+  "name": "Familiar Музей"
+ },
+ {
+  "key": "shelf_ru",
+  "id": "UCQPQIoWwrzxskCuZvfzIjtA",
+  "name": "По полочкам"
+ }
+]
