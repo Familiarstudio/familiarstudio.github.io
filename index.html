@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Familiar — студия анимированных шортсов</title>
 <meta name="description" content="Familiar — студия коротких анимированных роликов про историю, науку и масштаб вещей. Каналы на YouTube и TikTok, ролики на заказ.">
-<meta name="theme-color" content="#0b0a0d">
+<meta name="theme-color" content="#0c0b0e">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
 
@@ -24,28 +24,29 @@
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Onest:wght@400;500;600&family=Playfair+Display:ital,wght@0,600;0,800;1,500;1,700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/style.css">
+<link href="https://fonts.googleapis.com/css2?family=Literata:ital,opsz,wght@0,7..72,300..600;1,7..72,300..600&family=Golos+Text:wght@400;500;600&family=Oswald:wght@500;600&family=Caveat:wght@500;700&family=PT+Mono&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css?v=11">
 </head>
 <body>
 <a class="skip" href="#main" data-i18n="skip">К содержанию</a>
 <div class="grain" aria-hidden="true"></div>
 
-<!-- depth gauge: scroll = descent -->
+<!-- depth gauge: the page is a dive, sea level at the hero's waterline, the seabed at the order form -->
 <div class="gauge" aria-hidden="true">
-  <div class="gauge__track"><div class="gauge__fill"></div></div>
   <div class="gauge__read"><span class="gauge__label" data-i18n="gauge">глубина</span><span class="gauge__num">0</span><span class="gauge__unit" data-i18n="m">м</span></div>
+  <div class="gauge__track"><div class="gauge__fill"></div><i class="gauge__tick" style="--at:34.8%" data-label="Титаник · 3 800"></i></div>
 </div>
 
 <header class="nav" id="top">
   <a class="brand" href="#top" aria-label="Familiar">
-    <svg class="brand__mark" viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="29" fill="none" stroke="currentColor" stroke-width="3"/><circle cx="32" cy="32" r="24" fill="none" stroke="currentColor" stroke-width=".8" opacity=".55"/><path fill="currentColor" d="M21 18h22v7.4h-1.7c-1.2-2.8-2.6-4.4-5.6-4.6l-4.4-.1v9.6h2.2c2.3 0 3-1.2 3.6-3.6h1.6v10.3h-1.6c-.6-2.5-1.3-3.7-3.6-3.7h-2.2v8.4c0 1.7.6 2.2 3.4 2.5V46H21v-1.8c2-.3 2.6-.8 2.6-2.5V22.3c0-1.7-.6-2.1-2.6-2.5z"/></svg>
+    <svg class="brand__mark" viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="29" fill="none" stroke="currentColor" stroke-width="3"/><path fill="currentColor" d="M21 18h22v7.4h-1.7c-1.2-2.8-2.6-4.4-5.6-4.6l-4.4-.1v9.6h2.2c2.3 0 3-1.2 3.6-3.6h1.6v10.3h-1.6c-.6-2.5-1.3-3.7-3.6-3.7h-2.2v8.4c0 1.7.6 2.2 3.4 2.5V46H21v-1.8c2-.3 2.6-.8 2.6-2.5V22.3c0-1.7-.6-2.1-2.6-2.5z"/></svg>
     <span class="brand__name">Familiar</span>
   </a>
   <nav class="nav__links" aria-label="Разделы">
+    <a href="#top-videos" data-i18n="nav.top">Лучшее</a>
     <a href="#formats" data-i18n="nav.formats">Форматы</a>
-    <a href="#tiktok" data-i18n="nav.tiktok">TikTok</a>
-    <a href="#order" data-i18n="nav.order">Заказать</a>
+    <a href="#tiktok" data-i18n="nav.tiktok">Новое и TikTok</a>
+    <a href="#order" data-i18n="nav.order">Заказать ролик</a>
   </nav>
   <button class="lang" type="button" aria-label="Switch language / Сменить язык">
     <span data-l="ru">RU</span><span class="lang__sep">/</span><span data-l="en">EN</span>
@@ -54,232 +55,322 @@
 
 <main id="main">
 
-<!-- HERO -->
+<!-- HERO: the surface. Below the waterline the page goes under -->
 <section class="hero">
-  <div class="hero__glow" aria-hidden="true"></div>
   <div class="hero__copy">
-    <p class="kicker reveal"><span class="dot"></span><span data-i18n="hero.kicker">Студия анимированных шортсов · YouTube · TikTok</span></p>
-    <h1 class="hero__title reveal" data-i18n="hero.title">История и&nbsp;наука, <em>нарисованные</em> за&nbsp;минуту</h1>
-    <p class="hero__lead reveal" data-i18n="hero.lead">Спускаемся с&nbsp;вершины Эвереста на&nbsp;дно океана, расставляем легионы на&nbsp;карте, ставим ракеты в&nbsp;один ряд. Короткие вертикальные ролики, где сложное видно с&nbsp;первого кадра.</p>
+    <h1 class="hero__title" data-i18n="hero.title" data-words>История и&nbsp;наука, нарисованные за&nbsp;минуту</h1>
+    <p class="hero__lead reveal" data-i18n="hero.lead">Спускаемся с&nbsp;Эвереста на&nbsp;дно океана, расставляем легионы на&nbsp;карте, ставим ракеты в&nbsp;один ряд. Вертикальные ролики на&nbsp;минуту, где сложное видно с&nbsp;первого кадра.</p>
     <div class="hero__cta reveal">
-      <a class="btn btn--gold" href="#formats" data-i18n="hero.watch">Смотреть</a>
-      <a class="btn btn--ghost" href="#order" data-i18n="hero.order">Заказать видео</a>
+      <a class="btn" href="#top-videos"><span data-i18n="hero.watch">Смотреть ролики</span><i class="btn__arr" aria-hidden="true">↓</i></a>
+      <a class="link" href="#order" data-i18n="hero.order">Заказать ролик</a>
     </div>
-    <dl class="stats reveal">
-      <div><dt data-i18n="stat.1n">1&nbsp;000&nbsp;000+</dt><dd data-i18n="stat.1">просмотров у&nbsp;«Спускаемся»</dd></div>
-      <div><dt data-i18n="stat.2n">~293&nbsp;000</dt><dd data-i18n="stat.2">у&nbsp;самого популярного ролика «Спускаемся»</dd></div>
-      <div><dt data-i18n="stat.3n">~67&nbsp;000</dt><dd data-i18n="stat.3">у&nbsp;лучшего ролика «Битвы-ловушки»</dd></div>
+  </div>
+
+  <figure class="screen reveal">
+    <div class="screen__img">
+      <video class="screen__video" src="media/hero.mp4" poster="img/hero-poster.webp" autoplay muted loop playsinline preload="metadata" aria-label="Фрагмент ролика «Спускаемся»"></video>
+    </div>
+    <figcaption class="screen__cap"><span class="tc mono">00:00:00:00</span> <span data-i18n="hero.cap">«Спускаемся»: на&nbsp;какой глубине раздавит</span></figcaption>
+    <dl class="readout">
+      <div><dt data-i18n="stat.1">просмотров на&nbsp;русских каналах</dt><dd class="mono"><span class="odo" data-to="1336000" data-plus="+">1 336 000+</span></dd></div>
+      <div><dt data-i18n="stat.2">у&nbsp;самого популярного ролика</dt><dd class="mono"><span class="odo" data-to="303000" data-pre="~">~303 000</span></dd></div>
+      <div><dt data-i18n="stat.3">каналов на&nbsp;YouTube, RU и&nbsp;EN</dt><dd class="mono"><span class="odo" data-to="53">53</span></dd></div>
+      <p class="readout__note mono" data-i18n="stat.note">YouTube, 30.11.2026</p>
     </dl>
-    <p class="stats__note reveal" data-i18n="stat.note">YouTube, публичные ролики, конец ноября 2026</p>
-  </div>
-
-  <figure class="phone reveal" aria-label="Фрагмент ролика «Спускаемся»">
-    <div class="phone__body">
-      <video class="phone__video" src="media/hero.mp4" poster="img/hero-poster.webp" autoplay muted loop playsinline preload="metadata"></video>
-      <div class="phone__notch" aria-hidden="true"></div>
-    </div>
-    <figcaption class="phone__cap"><span class="mono">REC ●</span> <span data-i18n="hero.cap">кадр из&nbsp;«Спускаемся»: на&nbsp;какой глубине раздавит</span></figcaption>
   </figure>
-</section>
 
-<!-- FORMATS -->
-<section class="section" id="formats">
-  <header class="sec-head reveal">
-    <p class="sec-num mono">01 <span data-i18n="formats.num">— форматы</span></p>
-    <h2 class="sec-title" data-i18n="formats.title">У&nbsp;каждого канала — <em>свой мир</em></h2>
-    <p class="sec-lead" data-i18n="formats.lead">Каждый формат живёт на&nbsp;двух каналах: русском и&nbsp;английском. Кадры ниже — из&nbsp;наших роликов.</p>
-  </header>
-
-  <div class="cards">
-    <article class="card card--feature reveal">
-      <div class="card__media"><img style="--pos:50% 20%" src="img/descent.webp" alt="Батискаф с прожектором опускается в тёмную глубину" loading="lazy" width="540" height="960"></div>
-      <div class="card__body">
-        <span class="badge" data-i18n="c.descent.badge">1&nbsp;000&nbsp;000+ просмотров</span>
-        <h3 class="card__title" data-i18n="c.descent.t">Спускаемся</h3>
-        <p class="card__en mono">Down We Go</p>
-        <p class="card__text" data-i18n="c.descent.d">Погружения с&nbsp;глубиномером в&nbsp;кадре: от&nbsp;вершины Эвереста до&nbsp;дна Марианской впадины, метр за&nbsp;метром — и&nbsp;что встречается по&nbsp;пути.</p>
-        <div class="card__links">
-          <a href="https://www.youtube.com/channel/UCTPY_iyiJlrOua6_uQQN_pg" target="_blank" rel="noopener">YouTube RU <span aria-hidden="true">↗</span></a>
-          <a href="https://www.youtube.com/channel/UCo2hU5F5TZ9VrxjV7lA8Ygw" target="_blank" rel="noopener">YouTube EN <span aria-hidden="true">↗</span></a>
-        </div>
-      </div>
-    </article>
-
-    <article class="card reveal">
-      <div class="card__media"><img style="--pos:50% 14%" src="img/epic.webp" alt="Силуэты всадников на фоне закатного солнца" loading="lazy" width="540" height="960"></div>
-      <div class="card__body">
-        <span class="badge" data-i18n="c.epic.badge">топ-ролик ~67&nbsp;000</span>
-        <h3 class="card__title" data-i18n="c.epic.t">Битва-ловушка</h3>
-        <p class="card__en mono">Battle Traps</p>
-        <p class="card__text" data-i18n="c.epic.d">Знаменитые сражения, где одна сторона попала в&nbsp;ловушку. Фарсал, Левктры — на&nbsp;карте и&nbsp;на&nbsp;поле боя.</p>
-        <div class="card__links">
-          <a href="https://www.youtube.com/channel/UCdTmIWQbkXhATMvdiiodBqw" target="_blank" rel="noopener">YouTube RU <span aria-hidden="true">↗</span></a>
-          <a href="https://www.youtube.com/channel/UCHkfXTkF-rFh2FaP29kAhuQ" target="_blank" rel="noopener">YouTube EN <span aria-hidden="true">↗</span></a>
-        </div>
-      </div>
-    </article>
-
-    <article class="card reveal">
-      <div class="card__media"><img src="img/lineup.webp" alt="Ракеты разных эпох стоят в ряд на зелёном холме" loading="lazy" width="540" height="960"></div>
-      <div class="card__body">
-        <h3 class="card__title" data-i18n="c.lineup.t">Размеры в&nbsp;ряд</h3>
-        <p class="card__en mono">Size Lineup</p>
-        <p class="card__text" data-i18n="c.lineup.d">Ставим рядом то, что на&nbsp;глаз не&nbsp;сравнить: ракеты от&nbsp;«Фау-2» до&nbsp;«Сатурна-5», птиц выше человека.</p>
-        <div class="card__links">
-          <a href="https://www.youtube.com/channel/UCtODzm9oElcfaH3D0jo20Lg" target="_blank" rel="noopener">YouTube RU <span aria-hidden="true">↗</span></a>
-          <a href="https://www.youtube.com/channel/UCAtNrLrAJYbrBbQkWoorCJw" target="_blank" rel="noopener">YouTube EN <span aria-hidden="true">↗</span></a>
-        </div>
-      </div>
-    </article>
-
-    <article class="card reveal">
-      <div class="card__media"><img src="img/oneday.webp" alt="Пожилая женщина с длинной палкой на ночной лондонской улице" loading="lazy" width="540" height="960"></div>
-      <div class="card__body">
-        <h3 class="card__title" data-i18n="c.oneday.t">Один день тогда</h3>
-        <p class="card__en mono">A Day Back Then</p>
-        <p class="card__text" data-i18n="c.oneday.d">Один день из&nbsp;прошлого: например, лондонская будильщица, которой платили, чтобы рабочие вставали вовремя.</p>
-        <div class="card__links">
-          <a href="https://www.youtube.com/channel/UCzgIvgmOAsvzgCI5jfOh2uQ" target="_blank" rel="noopener">YouTube RU <span aria-hidden="true">↗</span></a>
-          <a href="https://www.youtube.com/channel/UCWwFxoLGVMYzbmzWFd5RZ7Q" target="_blank" rel="noopener">YouTube EN <span aria-hidden="true">↗</span></a>
-        </div>
-      </div>
-    </article>
-
-    <article class="card reveal">
-      <div class="card__media card__media--light"><img src="img/roundhead.webp" alt="Нарисованный викинг в рогатом шлеме и фиолетовый кот" loading="lazy" width="540" height="960"></div>
-      <div class="card__body">
-        <h3 class="card__title" data-i18n="c.roundhead.t">Нет, не&nbsp;так</h3>
-        <p class="card__en mono">Myth Doodles</p>
-        <p class="card__text" data-i18n="c.roundhead.d">Разбираем мифы, в&nbsp;которые все верят. Например, откуда у&nbsp;викингов взялись рогатые шлемы.</p>
-        <div class="card__links">
-          <a href="https://www.youtube.com/channel/UCRzHXK2O-PGMIYc1QKc0Znw" target="_blank" rel="noopener">YouTube RU <span aria-hidden="true">↗</span></a>
-          <a href="https://www.youtube.com/channel/UCyZnmEG-wsLBb2cXgZ2YGCw" target="_blank" rel="noopener">YouTube EN <span aria-hidden="true">↗</span></a>
-        </div>
-      </div>
-    </article>
-
-    <article class="card reveal">
-      <div class="card__media card__media--tier" aria-hidden="true">
-        <div class="tier">
-          <div class="tier__row"><b class="t-s">S</b><i></i><i></i></div>
-          <div class="tier__row"><b class="t-a">A</b><i></i><i></i><i></i></div>
-          <div class="tier__row"><b class="t-b">B</b><i></i><i></i></div>
-          <div class="tier__row"><b class="t-c">C</b><i></i></div>
-          <div class="tier__row"><b class="t-d">D</b><i></i><i></i></div>
-        </div>
-      </div>
-      <div class="card__body">
-        <h3 class="card__title" data-i18n="c.shelf.t">По&nbsp;полочкам</h3>
-        <p class="card__en mono">Top Shelf</p>
-        <p class="card__text" data-i18n="c.shelf.d">Айсберги и&nbsp;тир-листы: от&nbsp;того, что знают все, до&nbsp;фактов со&nbsp;дна. «Титаник», Чернобыль, танки Второй мировой.</p>
-        <div class="card__links">
-          <a href="https://www.youtube.com/channel/UCQPQIoWwrzxskCuZvfzIjtA" target="_blank" rel="noopener">YouTube RU <span aria-hidden="true">↗</span></a>
-          <a href="https://www.youtube.com/channel/UC9RZfS6Pq5h9yaNlD_hfDJg" target="_blank" rel="noopener">YouTube EN <span aria-hidden="true">↗</span></a>
-        </div>
-      </div>
-    </article>
-
-    <article class="card card--text reveal">
-      <div class="card__body">
-        <span class="badge badge--ember" data-i18n="c.museum.badge">новое</span>
-        <h3 class="card__title" data-i18n="c.museum.t">Familiar Музей</h3>
-        <p class="card__en mono">Familiar Museum</p>
-        <p class="card__text" data-i18n="c.museum.d">Абсурдные форматы на&nbsp;старых картинах и&nbsp;фото: подкаст двух бюстов, экскурсия для инопланетян, исторический «Тиндер».</p>
-        <div class="card__links">
-          <a href="https://www.youtube.com/channel/UCXpqB6Fu5yeb05GZQwknnYg" target="_blank" rel="noopener">YouTube RU <span aria-hidden="true">↗</span></a>
-          <a href="https://www.youtube.com/channel/UCEjXZT_nIWG4QuqvZzI9CBQ" target="_blank" rel="noopener">YouTube EN <span aria-hidden="true">↗</span></a>
-        </div>
-      </div>
-    </article>
+  <div class="sea" aria-hidden="true">
+    <svg class="sea__wave" viewBox="0 0 1200 40" preserveAspectRatio="none"><path d="M0 20 Q 75 6 150 20 T 300 20 T 450 20 T 600 20 T 750 20 T 900 20 T 1050 20 T 1200 20 T 1350 20 T 1500 20 V40 H0Z"/></svg>
+    <span class="sea__label mono" data-i18n="sea">0 м · уровень моря</span>
   </div>
 </section>
 
-<!-- TIKTOK + TELEGRAM -->
-<section class="section" id="tiktok">
-  <header class="sec-head reveal">
-    <p class="sec-num mono">02 <span data-i18n="tt.num">— TikTok и Telegram</span></p>
-    <h2 class="sec-title" data-i18n="tt.title">Ещё нас можно <em>листать</em></h2>
+<!-- TOP VIDEOS: film strip -->
+<section class="tops" id="top-videos">
+  <header class="tops__head">
+    <h2 class="h2 reveal"><span data-i18n="top.title">Кольскую скважину посмотрели</span> <span class="mono num" data-views-top>302 623</span> <span data-i18n="top.title2">раза</span></h2>
+    <p class="tops__lead reveal" data-i18n="top.lead">Дальше по&nbsp;убыванию: двенадцать самых популярных роликов, по&nbsp;одному-два с&nbsp;канала. Ленту можно тянуть, кадр открывает ролик на&nbsp;YouTube.</p>
   </header>
-  <div class="socials">
-    <a class="soc reveal" data-link="tiktokRu" href="https://www.tiktok.com/@roflotekafamiliar" target="_blank" rel="noopener">
-      <span class="soc__tag mono">TikTok · RU</span>
-      <span class="soc__name" data-i18n="tt.rofl.t">Рофлотека</span>
-      <span class="soc__text" data-i18n="tt.rofl.d">Юмор на&nbsp;русском</span>
-      <span class="soc__handle mono">@roflotekafamiliar ↗</span>
-    </a>
-    <a class="soc reveal" data-link="tiktokEn" href="https://www.tiktok.com/@familiarstudio" target="_blank" rel="noopener">
-      <span class="soc__tag mono">TikTok · EN</span>
-      <span class="soc__name">Familiar Edits</span>
-      <span class="soc__text" data-i18n="tt.edits.d">Эдиты на&nbsp;английском</span>
-      <span class="soc__handle mono">@familiarstudio ↗</span>
-    </a>
-    <a class="soc reveal" href="https://www.tiktok.com/@descentfamiliar" target="_blank" rel="noopener">
-      <span class="soc__tag mono">TikTok · RU</span>
-      <span class="soc__name" data-i18n="tt.soon.t">Спускаемся</span>
-      <span class="soc__text" data-i18n="tt.soon.d">Погружения в&nbsp;TikTok</span>
-      <span class="soc__handle mono">@descentfamiliar ↗</span>
-    </a>
+  <div class="strip" tabindex="0" aria-label="Лучшие ролики студии">
+    <div class="strip__track"></div>
   </div>
-
-  <div class="tg reveal">
-    <div class="tg__copy">
-      <p class="tg__tag mono">Telegram</p>
-      <h3 class="tg__title" data-i18n="tg.title">Новости студии и&nbsp;новые ролики</h3>
-      <p class="tg__text" data-i18n="tg.text">Выходит новый ролик или запускаем формат — пишем в&nbsp;канал.</p>
-    </div>
-    <a class="btn btn--gold" data-link="telegram" href="#" target="_blank" rel="noopener" data-i18n="tg.btn">Открыть канал</a>
-  </div>
+  <p class="hand tops__note" aria-hidden="true" data-i18n="top.note">столбик под кадром — просмотры, в&nbsp;одном масштабе</p>
 </section>
 
-<!-- ORDER -->
-<section class="section section--order" id="order">
-  <header class="sec-head reveal">
-    <p class="sec-num mono">03 <span data-i18n="o.num">— на заказ</span></p>
-    <h2 class="sec-title" data-i18n="o.title">Расскажем о&nbsp;вашей теме <em>так&nbsp;же</em></h2>
-    <p class="sec-lead" data-i18n="o.lead">Делаем короткий вертикальный анимированный ролик на&nbsp;30–60 секунд: история, наука, объяснение продукта, история бренда. Анимацию рисуем сами — без картинок, сгенерированных нейросетью.</p>
-  </header>
-
-  <div class="order">
-    <ol class="steps">
-      <li class="step reveal"><span class="step__n mono">01</span><div><h4 data-i18n="s1.t">Заявка</h4><p data-i18n="s1.d">Вы пишете, о&nbsp;чём ролик и&nbsp;для кого. Хватит пары предложений.</p></div></li>
-      <li class="step reveal"><span class="step__n mono">02</span><div><h4 data-i18n="s2.t">Сценарий на&nbsp;согласование</h4><p data-i18n="s2.d">Присылаем текст и&nbsp;идею подачи. Начинаем рисовать, когда вы скажете «да».</p></div></li>
-      <li class="step reveal"><span class="step__n mono">03</span><div><h4 data-i18n="s3.t">Ролик</h4><p data-i18n="s3.d">Рисуем, анимируем, озвучиваем, сводим звук.</p></div></li>
-      <li class="step reveal"><span class="step__n mono">04</span><div><h4 data-i18n="s4.t">Правки</h4><p data-i18n="s4.d">Смотрите готовый ролик и&nbsp;говорите, что поправить.</p></div></li>
-      <li class="step step--price reveal"><span class="step__n mono">₽</span><div><h4 data-i18n="price.t">Стоимость</h4><p data-i18n="price.d">Стоимость — после обсуждения задачи.</p></div></li>
+<!-- FORMATS: every one in its own picture -->
+<section id="formats" class="formats">
+  <nav class="toc reveal" aria-label="Форматы">
+    <p class="toc__lead" data-i18n="formats.lead">Семь форматов, у&nbsp;каждого по&nbsp;два канала, русский и&nbsp;английский:</p>
+    <ol>
+      <li><a href="#f-descent" data-i18n="c.descent.t">Спускаемся</a></li>
+      <li><a href="#f-epic" data-i18n="c.epic.t">Битва-ловушка</a></li>
+      <li><a href="#f-lineup" data-i18n="c.lineup.t">Размеры в&nbsp;ряд</a></li>
+      <li><a href="#f-oneday" data-i18n="c.oneday.t">Один день тогда</a></li>
+      <li><a href="#f-myth" data-i18n="c.roundhead.t">Нет, не&nbsp;так</a></li>
+      <li><a href="#f-shelf" data-i18n="c.shelf.t">По&nbsp;полочкам</a></li>
+      <li><a href="#f-museum" data-i18n="c.museum.t">Familiar Музей</a></li>
     </ol>
+  </nav>
 
-    <form class="form reveal" id="order-form" novalidate>
-      <h3 class="form__title" data-i18n="f.title">Заявка</h3>
+  <!-- 1. descent: a real depth ruler, every stop is an episode -->
+  <article class="fx fx--descent" id="f-descent">
+    <div class="fx__in">
+      <div class="descent__pic reveal">
+        <img src="img/descent.webp" alt="Батискаф с прожектором опускается в тёмную глубину" loading="lazy" width="540" height="960">
+        <span class="bubbles" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></span>
+      </div>
+      <div class="descent__copy">
+        <p class="fx__views mono"><span data-views="descent"></span></p>
+        <h3 class="fx__name" data-i18n="c.descent.t">Спускаемся</h3>
+        <p class="fx__text" data-i18n="c.descent.d">Погружения с&nbsp;глубиномером в&nbsp;кадре: от&nbsp;вершины Эвереста до&nbsp;дна Марианской впадины, метр за&nbsp;метром, и&nbsp;что встречается по&nbsp;пути. Самый популярный формат студии, больше миллиона просмотров.</p>
+        <ol class="depth reveal">
+          <li style="--d:0"><span class="mono">0 м</span><a href="https://youtube.com/shorts/VIoOk53xp_k" target="_blank" rel="noopener" data-i18n="d.1">От&nbsp;вершины Эвереста до&nbsp;дна океана</a></li>
+          <li style="--d:.317"><span class="mono">3 800 м</span><span data-i18n="d.2">Здесь лежит «Титаник»</span></li>
+          <li style="--d:.333"><span class="mono" data-i18n="d.3n">4 км</span><a href="https://youtube.com/shorts/-wznv3CKvjc" target="_blank" rel="noopener" data-i18n="d.3">Самая глубокая шахта мира</a></li>
+          <li style="--d:.91"><span class="mono">10 916 м</span><a href="https://youtube.com/shorts/m5CLuaIkOi8" target="_blank" rel="noopener" data-i18n="d.4">Дно Марианской впадины. На&nbsp;какой глубине раздавит</a></li>
+          <li style="--d:1"><span class="mono" data-i18n="d.5n">12 км</span><a href="https://youtube.com/shorts/BzhPsT_SlNQ" target="_blank" rel="noopener" data-i18n="d.5">Кольская скважина. Порода дала отпор</a></li>
+        </ol>
+        <div class="fx__act">
+          <a class="btn" href="https://youtube.com/shorts/BzhPsT_SlNQ" target="_blank" rel="noopener"><span data-i18n="c.descent.w">Смотреть: 12&nbsp;км вглубь Земли</span><i class="btn__arr" aria-hidden="true">↗</i></a>
+          <p class="chan"><span data-i18n="chan">канал:</span> <a href="https://www.youtube.com/channel/UCTPY_iyiJlrOua6_uQQN_pg" target="_blank" rel="noopener">RU</a> · <a href="https://www.youtube.com/channel/UCo2hU5F5TZ9VrxjV7lA8Ygw" target="_blank" rel="noopener">EN</a></p>
+        </div>
+      </div>
+    </div>
+  </article>
+
+  <!-- 2. battle traps: the map we draw, the field from the video -->
+  <article class="fx fx--epic" id="f-epic">
+    <div class="fx__in">
+      <div class="epic__copy">
+        <p class="fx__views mono"><span data-views="epic"></span></p>
+        <h3 class="fx__name" data-i18n="c.epic.t">Битва-ловушка</h3>
+        <p class="epic__quote" data-i18n="c.epic.q">«На&nbsp;Цезаря неслись семь тысяч всадников. Ответ он&nbsp;спрятал заранее».</p>
+        <p class="fx__text" data-i18n="c.epic.d">Знаменитые сражения, где одна сторона попала в&nbsp;ловушку. Фарсал, Левктры: сначала на&nbsp;карте, потом на&nbsp;поле боя.</p>
+        <div class="fx__act">
+          <a class="btn" href="https://youtube.com/shorts/q8Gw49Vl6kc" target="_blank" rel="noopener"><span data-i18n="c.epic.w">Смотреть Фарсал</span><i class="btn__arr" aria-hidden="true">↗</i></a>
+          <p class="chan"><span data-i18n="chan">канал:</span> <a href="https://www.youtube.com/channel/UCdTmIWQbkXhATMvdiiodBqw" target="_blank" rel="noopener">RU</a> · <a href="https://www.youtube.com/channel/UCHkfXTkF-rFh2FaP29kAhuQ" target="_blank" rel="noopener">EN</a></p>
+        </div>
+      </div>
+      <figure class="map reveal" aria-label="Схема: конница атакует фланг Цезаря и упирается в спрятанную линию">
+        <svg viewBox="0 0 400 300" aria-hidden="true">
+          <defs>
+            <pattern id="hatch" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="6" stroke="#8b6b45" stroke-width="1" opacity=".35"/></pattern>
+            <marker id="ah" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10z" fill="#c8452f"/></marker>
+            <marker id="ab" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10z" fill="#3e6ea6"/></marker>
+          </defs>
+          <rect width="400" height="300" fill="#2b2219"/>
+          <path class="map__river" d="M-10 40 C 60 30, 120 70, 190 50 S 330 20, 410 45" fill="none" stroke="#3f5f6f" stroke-width="7" stroke-linecap="round" opacity=".7"/>
+          <path d="M310 160 c20 -30 60 -20 90 -40 v180 h-130 c10 -60 20 -100 40 -140z" fill="url(#hatch)"/>
+          <text class="map__lbl" x="22" y="282">ФАРСАЛ</text>
+          <!-- Pompey: red -->
+          <g class="map__red">
+            <rect x="150" y="95" width="160" height="12" fill="#c8452f"/>
+            <rect x="60" y="88" width="70" height="20" fill="#c8452f" opacity=".85"/>
+          </g>
+          <text class="map__note" x="40" y="80">7 000</text>
+          <!-- Caesar: blue -->
+          <rect x="150" y="190" width="160" height="12" fill="#3e6ea6"/>
+          <rect x="150" y="212" width="160" height="10" fill="#3e6ea6" opacity=".6"/>
+          <g class="map__hidden"><rect x="96" y="214" width="46" height="10" fill="#7fb0e6"/></g>
+          <!-- cavalry charge and the turn back -->
+          <path class="map__charge" d="M95 110 C 95 150, 110 175, 125 200" fill="none" stroke="#c8452f" stroke-width="4" marker-end="url(#ah)"/>
+          <path class="map__counter" d="M118 212 C 105 180, 80 150, 60 125" fill="none" stroke="#3e6ea6" stroke-width="4" stroke-dasharray="8 6" marker-end="url(#ab)"/>
+        </svg>
+        <img class="map__field" src="img/epic.webp" alt="Силуэты всадников на фоне закатного солнца" loading="lazy" width="540" height="960">
+        <figcaption class="hand" data-i18n="c.epic.cap">спрятанная линия, от&nbsp;руки</figcaption>
+      </figure>
+    </div>
+  </article>
+
+  <!-- 3. size lineup: frames stand on one baseline -->
+  <article class="fx fx--lineup" id="f-lineup">
+    <div class="fx__in">
+      <div class="lineup reveal" aria-hidden="true">
+        <div class="lineup__ruler"></div>
+        <figure class="lineup__item" style="--h:100%"><img src="img/lineup.webp" alt="" loading="lazy" width="540" height="960"></figure>
+        <figure class="lineup__item" style="--h:62%"><img src="img/top/IDVxyBqDfMU.webp" alt="" loading="lazy" width="405" height="720"></figure>
+        <figure class="lineup__item lineup__item--man" style="--h:9%">
+          <svg viewBox="0 0 20 50"><circle cx="10" cy="6" r="5"/><path d="M10 12 v20 M10 18 l-8 9 M10 18 l8 9 M10 32 l-6 17 M10 32 l6 17" stroke-width="3" stroke-linecap="round" fill="none"/></svg>
+        </figure>
+        <span class="hand lineup__note" data-i18n="c.lineup.note">а&nbsp;это вы</span>
+      </div>
+      <div class="lineup__copy">
+        <p class="fx__views mono"><span data-views="lineup"></span></p>
+        <h3 class="fx__name" data-i18n="c.lineup.t">Размеры в&nbsp;ряд</h3>
+        <p class="fx__text" data-i18n="c.lineup.d">Ставим рядом то, что на&nbsp;глаз не&nbsp;сравнить: ракеты от&nbsp;«Фау-2» до&nbsp;«Сатурна-5», птиц выше человека.</p>
+        <div class="fx__act">
+          <a class="btn" href="https://youtube.com/shorts/IDVxyBqDfMU" target="_blank" rel="noopener"><span data-i18n="c.lineup.w">Смотреть: птица без крыльев</span><i class="btn__arr" aria-hidden="true">↗</i></a>
+          <p class="chan"><span data-i18n="chan">канал:</span> <a href="https://www.youtube.com/channel/UCtODzm9oElcfaH3D0jo20Lg" target="_blank" rel="noopener">RU</a> · <a href="https://www.youtube.com/channel/UCAtNrLrAJYbrBbQkWoorCJw" target="_blank" rel="noopener">EN</a></p>
+        </div>
+      </div>
+    </div>
+  </article>
+
+  <!-- 4. a day back then: the sun crosses as you scroll -->
+  <article class="fx fx--oneday" id="f-oneday">
+    <div class="sky" aria-hidden="true"><i class="sky__sun"></i></div>
+    <div class="fx__in">
+      <div class="oneday__copy">
+        <p class="fx__views mono"><span data-views="oneday"></span></p>
+        <h3 class="fx__name" data-i18n="c.oneday.t">Один день тогда</h3>
+        <p class="fx__text" data-i18n="c.oneday.d">Один день из&nbsp;прошлого. Лондонская будильщица с&nbsp;длинной палкой выходит затемно: ей платили, чтобы рабочие вставали вовремя. А&nbsp;у&nbsp;римского легионера самое тяжёлое в&nbsp;дне — не&nbsp;бой, а&nbsp;лопата.</p>
+        <div class="fx__act">
+          <a class="btn" href="https://youtube.com/shorts/HchOxXjxh3Y" target="_blank" rel="noopener"><span data-i18n="c.oneday.w">Смотреть день легионера</span><i class="btn__arr" aria-hidden="true">↗</i></a>
+          <p class="chan"><span data-i18n="chan">канал:</span> <a href="https://www.youtube.com/channel/UCzgIvgmOAsvzgCI5jfOh2uQ" target="_blank" rel="noopener">RU</a> · <a href="https://www.youtube.com/channel/UCWwFxoLGVMYzbmzWFd5RZ7Q" target="_blank" rel="noopener">EN</a></p>
+        </div>
+      </div>
+      <div class="oneday__pics">
+        <figure class="reveal"><img src="img/oneday.webp" alt="Пожилая женщина с длинной палкой на ночной лондонской улице" loading="lazy" width="540" height="960"><figcaption class="hand" data-i18n="c.oneday.c1">Лондон, до&nbsp;рассвета</figcaption></figure>
+        <figure class="reveal"><img src="img/top/HchOxXjxh3Y.webp" alt="Римский легионер с поклажей на рассвете" loading="lazy" width="405" height="720"><figcaption class="hand" data-i18n="c.oneday.c2">Рим, рассвет и&nbsp;20&nbsp;кг поклажи</figcaption></figure>
+      </div>
+    </div>
+  </article>
+
+  <!-- 5. myth doodles: on paper, with a stamp -->
+  <article class="fx fx--myth" id="f-myth">
+    <div class="fx__in">
+      <div class="myth__copy">
+        <p class="fx__views mono"><span data-views="roundhead"></span></p>
+        <h3 class="fx__name" data-i18n="c.roundhead.t">Нет, не&nbsp;так</h3>
+        <ul class="myths reveal">
+          <li><s data-i18n="m.1">Лето наступает, когда Земля ближе к&nbsp;Солнцу.</s></li>
+          <li><s data-i18n="m.2">Викинги ходили в&nbsp;рогатых шлемах.</s></li>
+        </ul>
+        <p class="fx__text" data-i18n="c.roundhead.d">Разбираем мифы, в&nbsp;которые все верят, и&nbsp;рисуем, как было на&nbsp;самом деле. Например, откуда у&nbsp;викингов взялись рогатые шлемы.</p>
+        <div class="fx__act">
+          <a class="btn btn--ink" href="https://youtube.com/shorts/HP2B0Epd2-s" target="_blank" rel="noopener"><span data-i18n="c.roundhead.w">Смотреть, откуда лето</span><i class="btn__arr" aria-hidden="true">↗</i></a>
+          <p class="chan"><span data-i18n="chan">канал:</span> <a href="https://www.youtube.com/channel/UCRzHXK2O-PGMIYc1QKc0Znw" target="_blank" rel="noopener">RU</a> · <a href="https://www.youtube.com/channel/UCyZnmEG-wsLBb2cXgZ2YGCw" target="_blank" rel="noopener">EN</a></p>
+        </div>
+      </div>
+      <figure class="myth__pic reveal">
+        <img src="img/roundhead.webp" alt="Нарисованный викинг в рогатом шлеме и фиолетовый кот" loading="lazy" width="540" height="960">
+        <span class="stamp" data-i18n="stamp">НЕТ,<br>НЕ&nbsp;ТАК</span>
+      </figure>
+    </div>
+  </article>
+
+  <!-- 6. top shelf: the studio ranks its own formats, a real tier list -->
+  <article class="fx fx--shelf" id="f-shelf">
+    <div class="fx__in">
+      <div class="shelf__copy">
+        <p class="fx__views mono"><span data-views="shelf"></span></p>
+        <h3 class="fx__name" data-i18n="c.shelf.t">По&nbsp;полочкам</h3>
+        <p class="fx__text" data-i18n="c.shelf.d">Айсберги и&nbsp;тир-листы: от&nbsp;того, что знают все, до&nbsp;фактов со&nbsp;дна. «Титаник», Чернобыль, танки Второй мировой.</p>
+        <p class="shelf__self" data-i18n="c.shelf.self">Мы&nbsp;разложили по&nbsp;полочкам и&nbsp;себя: форматы студии по&nbsp;просмотрам на&nbsp;русских каналах. Сам формат «По&nbsp;полочкам» оказался внизу. Не&nbsp;двигали.</p>
+        <div class="fx__act">
+          <a class="btn" href="https://youtube.com/shorts/DJN2UfRhCW0" target="_blank" rel="noopener"><span data-i18n="c.shelf.w">Смотреть айсберг Бермудского треугольника</span><i class="btn__arr" aria-hidden="true">↗</i></a>
+          <p class="chan"><span data-i18n="chan">канал:</span> <a href="https://www.youtube.com/channel/UCQPQIoWwrzxskCuZvfzIjtA" target="_blank" rel="noopener">RU</a> · <a href="https://www.youtube.com/channel/UC9RZfS6Pq5h9yaNlD_hfDJg" target="_blank" rel="noopener">EN</a></p>
+        </div>
+      </div>
+      <div class="tier reveal" role="table" aria-label="Тир-лист форматов студии по просмотрам"></div>
+    </div>
+  </article>
+
+  <!-- 7. museum: a real frame on a gallery wall, with wall labels -->
+  <article class="fx fx--museum" id="f-museum">
+    <div class="fx__in">
+      <figure class="gallery reveal">
+        <a class="gilt" href="https://youtube.com/shorts/9Tdhx2j3Hic" target="_blank" rel="noopener" aria-label="Кадр из ролика на YouTube"><img src="img/top/9Tdhx2j3Hic.webp" alt="" loading="lazy" width="405" height="720"></a>
+      </figure>
+      <div class="museum__copy">
+        <p class="fx__views mono"><span data-views="museum"></span></p>
+        <h3 class="fx__name" data-i18n="c.museum.t">Familiar Музей</h3>
+        <p class="fx__text" data-i18n="c.museum.d">Абсурдные форматы на&nbsp;старых картинах и&nbsp;фото. Экспозиция:</p>
+        <ul class="labels">
+          <li data-i18n="c.museum.l1"><b>Подкаст</b> двух мраморных бюстов</li>
+          <li data-i18n="c.museum.l2"><b>Экскурсия</b> для инопланетян</li>
+          <li data-i18n="c.museum.l3"><b>Исторический «Тиндер»</b></li>
+        </ul>
+        <div class="fx__act">
+          <a class="btn" href="https://www.youtube.com/channel/UCXpqB6Fu5yeb05GZQwknnYg" target="_blank" rel="noopener"><span data-i18n="c.museum.w">Зайти в&nbsp;музей</span><i class="btn__arr" aria-hidden="true">↗</i></a>
+          <p class="chan"><span data-i18n="chan.en">английский канал:</span> <a href="https://www.youtube.com/channel/UCEjXZT_nIWG4QuqvZzI9CBQ" target="_blank" rel="noopener">EN</a></p>
+        </div>
+      </div>
+    </div>
+  </article>
+
+  <!-- 18 newer formats: honest small numbers -->
+  <div class="more">
+    <h3 class="more__title reveal"><span data-i18n="more.title">Ещё восемнадцать форматов. У&nbsp;самого тихого пока</span> <span class="mono" data-min-views></span></h3>
+    <p class="more__lead" data-i18n="more.lead">Новые форматы студии. Здесь ссылки на&nbsp;русские каналы, английский двойник есть у&nbsp;каждого.</p>
+    <ul class="more__list"></ul>
+  </div>
+</section>
+
+<!-- NEW VIDEOS + TIKTOK -->
+<section class="tg-sec" id="tiktok">
+  <div class="tg">
+    <div class="tg__copy">
+      <h2 class="h2 reveal" data-i18n="tg.title">Только что вышло на&nbsp;наших каналах</h2>
+      <p class="tg__text" data-i18n="tg.text">Последние ролики студии на&nbsp;YouTube, кадр открывает ролик.</p>
+    </div>
+  </div>
+  <div class="fresh" hidden>
+    <div class="fresh__row"></div>
+  </div>
+
+  <div class="tt">
+    <p class="tt__head" data-i18n="tt.title">В&nbsp;TikTok три аккаунта:</p>
+    <a class="tt__row" data-link="tiktokRu" href="https://www.tiktok.com/@roflotekafamiliar" target="_blank" rel="noopener">
+      <span class="tt__h">@roflotekafamiliar</span><span class="tt__d" data-i18n="tt.rofl.d">Рофлотека, юмор на&nbsp;русском</span><i aria-hidden="true">↗</i>
+    </a>
+    <a class="tt__row" data-link="tiktokEn" href="https://www.tiktok.com/@familiarstudio" target="_blank" rel="noopener">
+      <span class="tt__h">@familiarstudio</span><span class="tt__d" data-i18n="tt.edits.d">Familiar Edits, эдиты на&nbsp;английском</span><i aria-hidden="true">↗</i>
+    </a>
+    <a class="tt__row" href="https://www.tiktok.com/@descentfamiliar" target="_blank" rel="noopener">
+      <span class="tt__h">@descentfamiliar</span><span class="tt__d" data-i18n="tt.soon.d">«Спускаемся», погружения теперь и&nbsp;в&nbsp;TikTok</span><i aria-hidden="true">↗</i>
+    </a>
+  </div>
+</section>
+
+<!-- ORDER: on the seabed -->
+<section class="order" id="order">
+  <div class="order__in">
+    <div class="order__copy">
+      <p class="order__depth mono" aria-hidden="true">10 916 м · <span data-i18n="o.bottom">дно</span></p>
+      <p class="order__kicker" data-i18n="o.kicker">Заказать ролик</p>
+      <h2 class="h2 reveal" data-i18n="o.title">Напишите тему в&nbsp;двух предложениях. Мы&nbsp;нарисуем из&nbsp;неё ролик на&nbsp;30–60&nbsp;секунд</h2>
+      <p class="order__lead" data-i18n="o.lead">История, наука, объяснение продукта или история бренда. Рисуем и&nbsp;анимируем сами, нейросетевых картинок в&nbsp;кадре нет.</p>
+      <p class="order__flow" data-i18n="o.flow">Сначала присылаем сценарий и&nbsp;идею подачи. Рисовать начинаем, когда вы скажете «да». Потом анимация, голос, звук, и&nbsp;вы&nbsp;говорите, что поправить. Цену называем, когда обсудим задачу.</p>
+      <div class="order__tg reveal">
+        <p class="order__tg-h mono">Telegram · @familiar_studio</p>
+        <p class="order__tg-t" data-i18n="otg.text">Новости студии, новые форматы и&nbsp;все свежие ролики. Подпишитесь, чтобы посмотреть, как мы&nbsp;работаем, прежде чем заказывать.</p>
+        <a class="btn" data-link="telegram" href="#" target="_blank" rel="noopener"><span data-i18n="tg.btn">Открыть канал</span><i class="btn__arr" aria-hidden="true">↗</i></a>
+      </div>
+    </div>
+
+    <form class="form" id="order-form" novalidate>
       <label class="field"><span data-i18n="f.name">Имя</span>
         <input name="name" type="text" autocomplete="name" required data-i18n-ph="f.name.ph" placeholder="Как к вам обращаться"></label>
       <label class="field"><span data-i18n="f.contact">Контакт</span>
         <input name="contact" type="text" required data-i18n-ph="f.contact.ph" placeholder="Telegram, почта или телефон"></label>
       <label class="field"><span data-i18n="f.about">О чём ролик</span>
-        <textarea name="about" rows="4" required data-i18n-ph="f.about.ph" placeholder="Тема, для кого ролик, где его покажете"></textarea></label>
+        <textarea name="about" rows="3" required data-i18n-ph="f.about.ph" placeholder="Тема, для кого ролик, где его покажете"></textarea></label>
       <div class="field-row">
-        <label class="field"><span data-i18n="f.deadline">Срок <i>— если есть</i></span>
+        <label class="field"><span data-i18n="f.deadline">Срок, если есть</span>
           <input name="deadline" type="text" data-i18n-ph="f.deadline.ph" placeholder="например, к 20 декабря"></label>
-        <label class="field"><span data-i18n="f.budget">Бюджет <i>— если есть</i></span>
+        <label class="field"><span data-i18n="f.budget">Бюджет, если есть</span>
           <input name="budget" type="text" data-i18n-ph="f.budget.ph" placeholder="ориентир"></label>
       </div>
       <p class="form__err" role="alert" hidden data-i18n="f.err">Заполните имя, контакт и тему ролика.</p>
-      <button class="btn btn--gold btn--wide" type="submit" data-i18n="f.submit">Скопировать заявку и открыть Telegram</button>
-      <p class="form__hint" data-i18n="f.hint">Форма ничего никуда не отправляет сама: текст заявки копируется, и открывается наш Telegram — останется вставить его в чат.</p>
+      <button class="btn btn--wide" type="submit"><span data-i18n="f.submit">Скопировать заявку и открыть Telegram</span><i class="btn__arr" aria-hidden="true">↗</i></button>
+      <p class="form__hint" data-i18n="f.hint">Форма сама ничего не&nbsp;отправляет: она копирует текст заявки и&nbsp;открывает нашего бота в&nbsp;Telegram. Останется вставить текст в&nbsp;чат.</p>
       <div class="form__done" hidden>
-        <p class="form__ok" role="status" data-i18n="f.ok">Текст заявки скопирован. В открывшемся чате нажмите «Старт» и вставьте его — мы ответим там же.</p>
-        <p class="form__fallback" hidden data-i18n="f.fallback">Не получилось скопировать автоматически — выделите текст ниже и скопируйте вручную.</p>
+        <p class="form__ok" role="status" data-i18n="f.ok">Текст заявки скопирован. В открывшемся чате нажмите «Старт» и вставьте его, ответим там же.</p>
+        <p class="form__fallback" hidden data-i18n="f.fallback">Скопировать автоматически не получилось. Выделите текст ниже и скопируйте вручную.</p>
         <textarea class="form__out" rows="6" readonly aria-label="Текст заявки"></textarea>
-        <a class="form__open mono" data-link="order" href="#" target="_blank" rel="noopener" data-i18n="f.open">Открыть Telegram ещё раз ↗</a>
+        <a class="form__open" data-link="order" href="#" target="_blank" rel="noopener" data-i18n="f.open">Открыть Telegram ещё раз</a>
       </div>
     </form>
   </div>
+  <svg class="seabed" viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true"><path d="M0 70 C 120 52, 230 88, 360 74 S 600 40, 760 66 S 1010 96, 1150 70 S 1360 50, 1440 64 V120 H0Z"/></svg>
 </section>
 
 </main>
 
 <footer class="foot">
   <div class="foot__brand">
-    <svg class="brand__mark" viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="29" fill="none" stroke="currentColor" stroke-width="3"/><circle cx="32" cy="32" r="24" fill="none" stroke="currentColor" stroke-width=".8" opacity=".55"/><path fill="currentColor" d="M21 18h22v7.4h-1.7c-1.2-2.8-2.6-4.4-5.6-4.6l-4.4-.1v9.6h2.2c2.3 0 3-1.2 3.6-3.6h1.6v10.3h-1.6c-.6-2.5-1.3-3.7-3.6-3.7h-2.2v8.4c0 1.7.6 2.2 3.4 2.5V46H21v-1.8c2-.3 2.6-.8 2.6-2.5V22.3c0-1.7-.6-2.1-2.6-2.5z"/></svg>
+    <svg class="brand__mark" viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="29" fill="none" stroke="currentColor" stroke-width="3"/><path fill="currentColor" d="M21 18h22v7.4h-1.7c-1.2-2.8-2.6-4.4-5.6-4.6l-4.4-.1v9.6h2.2c2.3 0 3-1.2 3.6-3.6h1.6v10.3h-1.6c-.6-2.5-1.3-3.7-3.6-3.7h-2.2v8.4c0 1.7.6 2.2 3.4 2.5V46H21v-1.8c2-.3 2.6-.8 2.6-2.5V22.3c0-1.7-.6-2.1-2.6-2.5z"/></svg>
     <span>© Familiar studio 2026</span>
   </div>
   <nav class="foot__links" aria-label="Ссылки">
@@ -287,10 +378,11 @@
     <a data-link="tiktokRu" href="#" target="_blank" rel="noopener">TikTok RU</a>
     <a data-link="tiktokEn" href="#" target="_blank" rel="noopener">TikTok EN</a>
     <a href="#formats" data-i18n="foot.yt">YouTube-каналы</a>
-    <a href="#order" data-i18n="nav.order">Заказать</a>
+    <a href="#order" data-i18n="nav.order">Заказать ролик</a>
   </nav>
 </footer>
 
-<script src="js/main.js"></script>
+<script src="js/data.js?v=11"></script>
+<script src="js/main.js?v=11"></script>
 </body>
 </html>

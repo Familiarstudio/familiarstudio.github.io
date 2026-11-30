@@ -21,6 +21,7 @@ from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
 STATE = HERE / 'announced.json'
+FRESH = HERE.parent / 'data' / 'fresh.json'   # the site's «только что вышло» row reads this file
 CHANNEL = '@familiar_studio'
 TOKEN = os.environ.get('TELEGRAM_BOT_TOKEN', '').strip()
 MAX_SHORTS = 10        # per digest; the rest go into the next one
@@ -109,10 +110,11 @@ def main():
     seeded = STATE.exists()
     state = json.load(open(STATE, encoding='utf-8')) if seeded else {'ids': []}
     seen = set(state['ids'])
-    new = []
+    new, every = [], []
     for c in chans:
         try:
             for v in feed(c['id']):
+                every.append({'id': v['id'], 'title': v['title'], 'channel': c['name'], 'short': v['short'], 'published': v['published']})
                 if v['id'] and v['id'] not in seen:
                     v['channel'] = c['name']
                     v['ctag'] = chan_tag(c['name'])
@@ -120,6 +122,10 @@ def main():
         except Exception as e:  # noqa: BLE001  one bad feed must not stop the rest
             print('feed failed', c['key'], e)
     new.sort(key=lambda v: v['published'])
+    every = sorted([v for v in every if v['id']], key=lambda v: v['published'], reverse=True)[:12]
+    if every:
+        FRESH.parent.mkdir(exist_ok=True)
+        json.dump({'videos': every}, open(FRESH, 'w', encoding='utf-8'), ensure_ascii=False, indent=0)
     if not seeded:
         state['ids'] = sorted(seen | {v['id'] for v in new})
         json.dump(state, open(STATE, 'w', encoding='utf-8'), indent=0)
