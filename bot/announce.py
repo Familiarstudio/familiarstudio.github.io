@@ -79,8 +79,11 @@ def main():
             # no description line: in quiz/myth formats it gives the answer away
             text = '🎬 <b>%s</b>\n\n▶️ <a href="%s">Смотреть на YouTube</a> · канал «%s»' % (
                 html.escape(v['title']), url, html.escape(v['channel']))
-            tg('sendMessage', chat_id=CHANNEL, text=text, parse_mode='HTML',
-               link_preview_options={'url': url, 'prefer_large_media': True, 'show_above_text': False})
+            # a vertical cover of the Short instead of a link preview: YouTube's preview card shows the description (spoiler)
+            try:
+                tg('sendPhoto', chat_id=CHANNEL, photo='https://i.ytimg.com/vi/%s/oar2.jpg' % v['id'], caption=text, parse_mode='HTML')
+            except Exception:
+                tg('sendPhoto', chat_id=CHANNEL, photo='https://i.ytimg.com/vi/%s/hqdefault.jpg' % v['id'], caption=text, parse_mode='HTML')
     if not DRY:
         state['ids'] = sorted(seen | {v['id'] for v in batch})
         json.dump(state, open(STATE, 'w', encoding='utf-8'), indent=0)
