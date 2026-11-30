@@ -76,8 +76,9 @@ def main():
     else:
         for v in batch:
             url = 'https://youtu.be/' + v['id']
-            text = '🎬 <b>%s</b>\n\n%s\n\n▶️ <a href="%s">Смотреть на YouTube</a> · канал «%s»' % (
-                html.escape(v['title']), html.escape(first_lines(v['desc'])), url, html.escape(v['channel']))
+            # no description line: in quiz/myth formats it gives the answer away
+            text = '🎬 <b>%s</b>\n\n▶️ <a href="%s">Смотреть на YouTube</a> · канал «%s»' % (
+                html.escape(v['title']), url, html.escape(v['channel']))
             tg('sendMessage', chat_id=CHANNEL, text=text, parse_mode='HTML',
                link_preview_options={'url': url, 'prefer_large_media': True, 'show_above_text': False})
     if not DRY:
