@@ -18,7 +18,7 @@ own posts and their automatic forwards are never touched. For everyone else:
 - Join/leave service messages are deleted to keep the thread clean.
 The owner gets one short note per run with what was banned. --self-test runs the rules on sample messages, no network.
 """
-import json, os, re, sys, urllib.request
+import json, os, re, sys, time, urllib.error, urllib.request
 
 TOKEN = os.environ.get('TELEGRAM_BOT_TOKEN', '').strip()
 API = 'https://api.telegram.org/bot%s/' % TOKEN
@@ -38,7 +38,14 @@ THANKS_EN = 'Thank you, we got your request. We will reply in this chat.'
 
 def call(method, **params):
     req = urllib.request.Request(API + method, data=json.dumps(params).encode(), headers={'Content-Type': 'application/json'})
-    r = json.loads(urllib.request.urlopen(req, timeout=60).read())
+    for attempt in range(3):                   # Telegram sometimes resets the connection from GitHub runners
+        try:
+            r = json.loads(urllib.request.urlopen(req, timeout=30).read())
+            break
+        except (urllib.error.URLError, ConnectionError, TimeoutError) as e:
+            if isinstance(e, urllib.error.HTTPError) or attempt == 2:
+                raise
+            print('%s: network error %s, retry %d' % (method, e, attempt + 1)); time.sleep(5 * (attempt + 1))
     if not r.get('ok'):
         raise RuntimeError('%s: %s' % (method, r.get('description')))
     return r['result']
@@ -211,7 +218,12 @@ def main():
         return self_test()
     if not TOKEN:
         sys.exit('TELEGRAM_BOT_TOKEN is not set')
-    ups = call('getUpdates', timeout=0, allowed_updates=['message', 'edited_message'])
+    try:
+        ups = call('getUpdates', timeout=0, allowed_updates=['message', 'edited_message'])
+    except (urllib.error.URLError, ConnectionError, TimeoutError) as e:
+        if isinstance(e, urllib.error.HTTPError):
+            raise
+        print('Telegram unreachable (%s); nothing was read, the next run picks the messages up' % e); return 0
     if not ups:
         print('no new messages'); return 0
     owner = owner_id()
