@@ -82,7 +82,7 @@ const EN = {
   'f.ok': 'Request text copied. In the chat that opens, press Start and paste it; we reply right there.',
   'f.fallback': 'Couldn’t copy automatically. Select the text below and copy it by hand.',
   'f.open': 'Open Telegram again',
-  'foot.yt': 'YouTube channels',
+  'foot.yt': 'YouTube channels', 'foot.privacy': 'Privacy Policy',
 };
 
 const META = {
